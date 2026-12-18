@@ -11,6 +11,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
 
+    <!-- Contrast fix 2026-12-18: darker cyan/amber text on light backgrounds (AA); dark contexts keep the original brand colours -->
+    <style id="contrast-fix-20261218">
+        html body .text-electric-cyan { color: #0E7490; }
+        html body .text-alert-amber { color: #A16207; }
+        html body footer .text-electric-cyan, html body .bg-midnight-blue .text-electric-cyan, html body .bg-primary-container .text-electric-cyan, html body .bg-on-background .text-electric-cyan, html body .hero-gradient .text-electric-cyan, html body .hero-gradient-desktop .text-electric-cyan, html body [class*="bg-electric-cyan/20"].text-electric-cyan, html body [class*="bg-electric-cyan/20"] .text-electric-cyan { color: #06B6D4; }
+        html body footer .text-alert-amber, html body .bg-midnight-blue .text-alert-amber, html body .bg-primary-container .text-alert-amber, html body .bg-on-background .text-alert-amber, html body .hero-gradient .text-alert-amber, html body .hero-gradient-desktop .text-alert-amber { color: #EAB308; }
+    </style>
+
     <script>
         tailwind.config = {
             theme: {
