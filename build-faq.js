@@ -94,8 +94,8 @@ const publisherConfig = {
   name: "Detailer Shield Insurance",
   parentName: "Contractors Choice Agency",
   parentUrl: "https://www.contractorschoiceagency.com",
-  url: "https://www.mobiledetailinsurance.com",
-  logo: "https://www.mobiledetailinsurance.com/images/placeholder-logo.webp",
+  url: "https://mobiledetailinsurance.com",
+  logo: "https://mobiledetailinsurance.com/images/placeholder-logo.webp",
   phone: "+1-844-967-5247",
   email: "josh@contractorschoiceagency.com",
   address: {
